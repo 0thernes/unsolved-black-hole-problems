@@ -56,9 +56,9 @@ OPEN problems in black-hole physics — statements, histories, ~25 key papers an
   https://github.com/0thernes/unsolved-black-hole-problems
 
 Full disclosure: it was assembled with substantial AI assistance and is
-internally citation-integrity-checked (every reference has a real identifier or
-note; none fabricated), but it has NOT yet been verified by human experts. It
-claims to solve nothing — it is a meta-analysis.
+mechanically checked so that every reference carries an identifier or a
+bibliographic note (presence only), but it has NOT yet been verified by
+human experts. It claims to solve nothing — it is a meta-analysis.
 
 Would you (or a student) be willing to glance at the one or two entries closest
 to your work (e.g. <problem #N: title>) and flag anything wrong, missing, or

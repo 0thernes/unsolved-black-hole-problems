@@ -16,9 +16,10 @@ Alexander Donahue's direction and review. See [docs/AI_REVIEW.md](docs/AI_REVIEW
 for exactly what "AI-reviewed meta-analysis" means here and what has and has
 **not** been independently verified.
 
-**Integrity.** Every paper carries a real identifier (arXiv / DOI / URL) or an
+**Integrity.** Every paper carries an identifier (arXiv / DOI / URL) or an
 explicit bibliographic note; the build pipeline drops any entry that has
-neither, so no fabricated citation can survive (see
+neither. This checks presence only, not that an identifier names the cited
+work, and the entries are not expert reviewed (see
 [PHILOSOPHY.md](PHILOSOPHY.md) and `scripts/validate.py`). The catalogue
 describes open problems and unproven conjectures and claims to solve none of
 them.

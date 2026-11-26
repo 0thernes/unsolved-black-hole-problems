@@ -34,7 +34,9 @@ Dated operational log. Human-readable narrative of what happened and why
   (each paper carries an identifier or a note; not expert reviewed).
   `scripts/apply_enrichment.py` enforces the integrity gate on merge — any paper
   lacking both an identifier (arXiv/DOI/URL) and a note is dropped, so nothing
-  fabricated survives. All READMEs regenerated; `rag/INDEX.jsonl` rebuilt to
+  fabricated survives. *(Correction 2026-11-26: the gate checks presence only,
+  not that an identifier names the cited work, so it cannot rule out a
+  fabricated entry.)* All READMEs regenerated; `rag/INDEX.jsonl` rebuilt to
   **584 records**; validate + CI green. Commits `cc1cf7d` (15) and `f5232fd` (#15).
 - **Fixed** the simulator's daily-research scheduled task: its "preferred local
   clone" path was missing a folder segment, forcing a slow clone-fallback

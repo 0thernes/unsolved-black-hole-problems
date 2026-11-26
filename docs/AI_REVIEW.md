@@ -14,11 +14,12 @@ Human-in-the-Loop). This document states honestly what that label does and does
   research-and-verification system** that searched the literature
   (Consensus → arXiv / Semantic Scholar) in waves, under Alexander Donahue's
   direction.
-- **Citation integrity (enforced mechanically).** Every paper entry must carry a
-  real identifier (arXiv / DOI / resolver URL) **or** an explicit bibliographic
+- **Citation integrity (enforced mechanically).** Every paper entry must carry an
+  identifier (arXiv / DOI / resolver URL) **or** an explicit bibliographic
   note. `scripts/validate.py` and `scripts/apply_enrichment.py` **drop any entry
-  that has neither**, so a fabricated or unverifiable citation cannot survive
-  into the catalogue or its RAG index. CI enforces this on every push.
+  that has neither**. CI enforces this on every push. The check is for presence
+  only: it does not confirm that an identifier resolves to the cited work, so it
+  cannot by itself rule out a wrong or fabricated entry.
 - **Truth tiers.** Every problem and paper is tagged with one of six truth tiers
   (established_theory … speculative_extension). No tier = no claim.
 - **Single-model review.** The content has been internally cross-checked by

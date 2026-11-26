@@ -21,6 +21,12 @@ No problem data, scripts or RAG records changed.
   problem's `README.md` and `problem.json`.
 - Removed local workstation paths from this changelog and from
   `docs/logs/PROJECT_LOG.md`.
+- Remaining docs brought in line with the README: AUTHORS.md, ARCHITECTURE.md,
+  docs/AI_REVIEW.md, KANBAN.md and the review-request template no longer say
+  that citations are "verified" or that no fabricated citation can survive;
+  the CI check tests presence of an identifier or note only. Dated notes were
+  added to PROJECT_LOG.md, the 2026-06-14 audit, this changelog's 2026-06-14
+  entry and the KANBAN ranking log (#03 is not solved in any case).
 
 ## 2026-06-14 — Public release: attribution, AI-review framing, #11 ↔ QNM link
 
@@ -53,7 +59,9 @@ No problem data, scripts or RAG records changed.
   error dropped it on the first pass.
 - Every paper carries a real identifier (arXiv/DOI/Consensus URL) **or** a
   bibliographic note; `scripts/apply_enrichment.py` drops any entry lacking both,
-  so no fabricated citation can survive. Physicist records include role, era,
+  so no fabricated citation can survive. *(Correction 2026-11-26: the gate
+  checks presence only, not that an identifier names the cited work.)*
+  Physicist records include role, era,
   affiliation, and a contribution summary (the "background, bio, and ideas").
 - All 16 READMEs regenerated from `problem.json` (`render_readme.py --force`).
 - Rebuilt `rag/INDEX.jsonl`: **584 records** (16 problems + ~410 papers + ~160

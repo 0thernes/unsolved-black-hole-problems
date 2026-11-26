@@ -2,8 +2,9 @@
 
 This is a **research-ops catalogue**: structured knowledge + a RAG pipeline +
 validation, not an application. The architecture optimizes for (a) integrity
-(nothing fabricated, everything validated), (b) retrievability (clean RAG), and
-(c) growth (new problems and enriched citations land without breaking anything).
+(every paper carries an identifier or a note, checked for presence; schema
+validated), (b) retrievability (clean RAG), and (c) growth (new problems and
+enriched citations land without breaking anything).
 
 ## Data flow
 
