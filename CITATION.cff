@@ -22,11 +22,11 @@ abstract: >-
   A ranked, research-grade catalogue of the major open problems about black
   holes (16 problems, from spacetime singularities to compact-object mass gaps),
   each with a precise statement, originator biographies, a curated set of ~25
-  verified key papers and ~10 key physicists, a truth-tier label, and RAG-ready
-  structured data. Assembled as an AI-reviewed meta-analysis of the published
-  literature (human-directed, citation-integrity controlled: every reference has
-  a real identifier or bibliographic note; none fabricated). It catalogues open
-  problems and does not claim to solve them.
+  sourced key papers and ~10 key physicists, a truth-tier label, and RAG-ready
+  structured data. Assembled with AI assistance as a review of the published
+  literature, under human direction. Every reference carries an identifier or
+  a bibliographic note, which CI checks; the entries have not been reviewed by
+  human experts. It catalogues open problems and solves none of them.
 keywords:
   - black holes
   - general relativity

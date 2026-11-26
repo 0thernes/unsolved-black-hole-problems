@@ -1,6 +1,16 @@
 # Unsolved Black-Hole Problems
 
-> **Canonical Ecosystem Hub:** This repository is the focused 16-problem black-hole physics catalogue (archived as **`0TH-DISC-006`**). For the **single consolidated master index** of all verified Lean 4 proofs, AMS-LaTeX white papers, computational builds, and live-synced cross-atlas status across `0thernes`, see [`0thernes/0thernes-research-archive`](https://github.com/0thernes/0thernes-research-archive) ([Live Portal](https://0thernes.github.io/0thernes-research-archive/)). For the unified 1,900-problem cross-disciplinary open-problems atlas, see [`0thernes/unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas) (`0TH-BUILD-007`).
+> **Archive entry.** This repository is a catalogue of 16 open black-hole
+> problems. It is archived as **`0TH-DISC-006`** in
+> [`0thernes/0thernes-research-archive`](https://github.com/0thernes/0thernes-research-archive),
+> the public archive of the author's papers, source repositories and audited
+> results. For what that work has and has not established, read the archive's
+> [RESULTS.md](https://github.com/0thernes/0thernes-research-archive/blob/main/RESULTS.md);
+> none of its results is peer reviewed. This catalogue contributes no result to
+> that list and solves none of the 16 problems below. The cross-disciplinary
+> open-problems atlas is
+> [`0thernes/unsolved-problems-mega-atlas`](https://github.com/0thernes/unsolved-problems-mega-atlas)
+> (`0TH-BUILD-007`).
 
 A ranked, research-grade catalogue of the major **open problems** about black
 holes — from the deepest, oldest foundational mysteries to the more tractable,
@@ -13,16 +23,18 @@ RAG-ready structured data.
 > structures** open problems. It does **not** claim to solve them, and it never
 > presents a conjecture, speculation, or preprint as settled fact. Every entry
 > carries a status and a truth tier. Where a problem is genuinely open, it says
-> so. Citations are real and verifiable; nothing here is fabricated. See
-> [PHILOSOPHY.md](PHILOSOPHY.md). This is the discipline that makes a catalogue
-> like this worth anything — rigor over bravado.
+> so. Every paper entry carries an arXiv, DOI or resolver identifier, or an
+> explicit bibliographic note; CI checks that one of these is present. That
+> check does not confirm every bibliographic detail, and the entries have not
+> been reviewed by human experts (see [docs/AI_REVIEW.md](docs/AI_REVIEW.md)).
+> See [PHILOSOPHY.md](PHILOSOPHY.md).
 
 **Author (Human-in-the-Loop):** Alexander Donahue
 ([0thernes](https://github.com/0thernes)). This is an **AI-reviewed
 meta-analysis** — assembled and reviewed with AI assistance (Anthropic Claude /
 Claude Code and a multi-agent research system) under Alexander Donahue's
-direction, with mechanical citation-integrity controls (every reference carries a
-real identifier or bibliographic note; none fabricated). Exactly what that does
+direction, with a mechanical citation check (every reference must carry an
+identifier or a bibliographic note, or it is dropped). Exactly what that does
 and does **not** claim — and the reproducible multi-model (Grok / Gemini / GPT /
 Claude) verification framework — is stated honestly in
 [docs/AI_REVIEW.md](docs/AI_REVIEW.md). **Expert review is welcome:** see
@@ -52,7 +64,7 @@ in its folder, and reordering is a normal, logged activity (see [KANBAN.md](KANB
 |---|---|---|---|---|
 | 01 | [Spacetime singularities & their quantum-gravity resolution](problems/01-spacetime-singularities/) | 1916 / 1965 | Schwarzschild; Penrose, Hawking | Open — needs quantum gravity |
 | 02 | [The black-hole information paradox](problems/02-information-paradox/) | 1975–76 | Hawking | Open — leading edge (islands/replica) |
-| 03 | [Microscopic origin of Bekenstein–Hawking entropy](problems/03-bekenstein-hawking-entropy/) | 1972–73 | Bekenstein; Hawking | Open in general; solved for SUSY extremal |
+| 03 | [Microscopic origin of Bekenstein–Hawking entropy](problems/03-bekenstein-hawking-entropy/) | 1972–73 | Bekenstein; Hawking | Open in general; reproduced by string-theory state counting for certain supersymmetric extremal black holes (Strominger and Vafa, 1996) |
 | 04 | [Strong cosmic censorship & the Cauchy horizon](problems/04-strong-cosmic-censorship/) | 1969 | Penrose | Open — recent (near-extremal) counterexamples |
 | 05 | [Weak cosmic censorship](problems/05-weak-cosmic-censorship/) | 1969 | Penrose | Open — known fragile cases |
 | 06 | [The firewall paradox (AMPS)](problems/06-firewall-paradox/) | 2012 | Almheiri, Marolf, Polchinski, Sully | Open — sharpens #02 |
@@ -85,14 +97,17 @@ schema/
 scripts/
   validate.py                 Validate structure + every problem.json vs schema.
   build_rag.py                Assemble rag/INDEX.jsonl from per-problem data.
+  render_readme.py            Render problem READMEs from problem.json.
+  apply_enrichment.py         Merge sourced papers/physicists into problem.json.
 rag/
   INDEX.jsonl                 Generated RAG corpus (problems, papers, physicists).
 problems/<NN-slug>/
-  README.md                   Narrative: statement, history, originator bio, ideas.
+  README.md                   Narrative: statement, history, originator bio,
+                              ideas, key papers and key physicists.
   problem.json                Structured source-of-truth (validated, RAG input).
-  papers.md                   Curated key papers (foundational + recent).
-  physicists.md               Key researchers, past and present.
 docs/
+  AI_REVIEW.md                What the AI-assisted review did and did not check.
+  ACADEMIC_REVIEW_REQUEST.md  How to send expert corrections.
   audits/  logs/              Audit reports and project logs.
 .github/workflows/ci.yml      Schema + structural validation on every push.
 ```

@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-11-26 — Claim wording corrected after the archive statement audit
+
+Part of the archive-wide statement audit
+([audit log](https://github.com/0thernes/0thernes-research-archive/blob/main/docs/reviews/2026-11-26-statement-audit.md)).
+No problem data, scripts or RAG records changed.
+
+- README: replaced the archive banner. It no longer describes the archive as an
+  index of "all verified Lean 4 proofs"; it links the archive's `RESULTS.md`,
+  says that none of those results is peer reviewed, and says that this
+  catalogue contributes no result and solves none of its 16 problems.
+- README: problem #03 status now credits the known partial result (string-theory
+  state counting for certain supersymmetric extremal black holes, Strominger and
+  Vafa 1996) instead of "solved for SUSY extremal".
+- README and CITATION.cff: "real and verifiable" and "verified key papers" are
+  replaced by what CI actually checks (an identifier or a bibliographic note is
+  present); the entries are not expert reviewed.
+- README: the layout no longer lists per-problem `papers.md` and
+  `physicists.md`, which do not exist; papers and physicists are in each
+  problem's `README.md` and `problem.json`.
+- Removed local workstation paths from this changelog and from
+  `docs/logs/PROJECT_LOG.md`.
+
 ## 2026-06-14 — Public release: attribution, AI-review framing, #11 ↔ QNM link
 
 - **Made public** on GitHub (was private). Visibility is source-viewing under the
@@ -37,7 +59,7 @@
 - Rebuilt `rag/INDEX.jsonl`: **584 records** (16 problems + ~410 papers + ~160
   physicists), each truth-tier-tagged. Validation + CI green.
 
-## 2026-06-14 — All 16 problems populated + RAG + moved to Z: dev drive
+## 2026-06-14 — All 16 problems populated + RAG + moved to a permanent workspace
 
 - Completed all 16 problem entries: each `problems/NN-slug/` now has a full
   `problem.json` (schema-validated) and a `README.md`. #01-#04 have hand-authored
@@ -50,9 +72,8 @@
 - Citations are real (arXiv/DOI/bibliographic notes); paper/physicist lists are
   honestly marked as curated seeds (the "25 papers / 10 physicists each"
   aspiration is recorded per problem, slated for sourced enrichment).
-- Repository relocated from a temporary C: workspace to the Z: ReFS dev drive
-  (`Z:\[Vibe Coded (AI)]\CLAUDECODE\Unsolved Black Hole Problems`), a sibling of
-  the simulator and the math-problems catalogue.
+- Repository relocated from a temporary local workspace to its permanent local
+  development location, next to the simulator project.
 
 ## 2026-06-14 — Repository created
 

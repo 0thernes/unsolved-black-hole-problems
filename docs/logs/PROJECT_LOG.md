@@ -19,28 +19,26 @@ Dated operational log. Human-readable narrative of what happened and why
   `scripts/render_readme.py` (single source of truth → narrative).
 - **RAG** `rag/INDEX.jsonl` built: 198 records (16 problems + ~90 papers +
   ~90 physicists), truth-tier-tagged. Validation + CI green throughout.
-- **Relocation to the Z: dev drive.** The repo was initially built in a
-  temporary `C:\bhwork` workspace (a workaround while Z: project locations were
-  churning mid-session). On user instruction this was corrected: the repo was
-  moved to `Z:\[Vibe Coded (AI)]\CLAUDECODE\Unsolved Black Hole Problems` (a
-  sibling of "Black Hole Simulation Lab" and "Unresolved Math Problems"), the
-  C: junctions were removed link-only (Z: targets verified unharmed), and
-  `C:\bhwork` was deleted. Standing rule recorded: **all dev work on the Z: ReFS
-  dev drive, never C:.**
+- **Relocation to the permanent workspace.** The repo was initially built in a
+  temporary local workspace. On user instruction it was moved to its permanent
+  local development location, next to the simulator project; temporary links
+  were removed without touching their targets, and the temporary workspace was
+  deleted. (Local paths removed from this log on 2026-11-26.)
 
 - **Enrichment pass — completed to spec.** Ran the multi-agent paper-search
   workflow (Consensus → arXiv/Semantic Scholar) in small waves to dodge the
   fleet-wide throttle. 15/16 problems landed on the first pass; #15 (primordial-BH
   dark matter) dropped on a transient socket error and was re-run via workflow
   resume (the other 15 returned from cache). Result: **all 16 problems now hold
-  24–30 verified papers and 10–11 physicists**, `metadata.confidence: "researched"`.
+  24–30 sourced papers and 10–11 physicists**, `metadata.confidence: "researched"`
+  (each paper carries an identifier or a note; not expert reviewed).
   `scripts/apply_enrichment.py` enforces the integrity gate on merge — any paper
   lacking both an identifier (arXiv/DOI/URL) and a note is dropped, so nothing
   fabricated survives. All READMEs regenerated; `rag/INDEX.jsonl` rebuilt to
   **584 records**; validate + CI green. Commits `cc1cf7d` (15) and `f5232fd` (#15).
 - **Fixed** the simulator's daily-research scheduled task: its "preferred local
-  clone" path was missing the `CLAUDECODE` segment, forcing a slow clone-fallback
-  each run. Corrected to `Z:\[Vibe Coded (AI)]\CLAUDECODE\Black Hole Simulation Lab`.
+  clone" path was missing a folder segment, forcing a slow clone-fallback
+  each run. Corrected to the simulator's actual local path.
 
 ### Open follow-ups
 
