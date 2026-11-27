@@ -1,0 +1,117 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+# Keep each item on one line. status: done | todo | partial | n/a (n/a needs a note).
+standard: "1.2.0"
+name: "unsolved-black-hole-problems"
+description: "Ranked, schema-validated research catalogue and RAG corpus of 16 open problems in black-hole physics (solves 0/16 problems)."
+owner: "0thernes"
+year: "2026"
+project_type: data
+stack: [python]
+flags:
+  public: true
+  package: false
+  visual: false
+  ui: false
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: false
+  perf: false
+  concurrent: false
+  numeric: false
+  experimental: false
+  ml: false
+  formal: false
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: todo}
+  A03: {status: done, evidence: "README.md#quickstart"}
+  A04: {status: done, evidence: "README.md#usage"}
+  A05: {status: n/a, note: "Structured JSON/Markdown research catalogue with no visual UI"}
+  A06: {status: done, evidence: "LICENSE"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION"}
+  A09: {status: done, evidence: "tests/test_catalogue.py"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml"}
+  A11: {status: todo}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: partial, note: ".gitattributes present; .editorconfig not yet added"}
+  A14: {status: partial, evidence: "docs/ACADEMIC_REVIEW_REQUEST.md", note: "Academic review workflow documented; standalone CONTRIBUTING.md not yet added"}
+  A15: {status: todo}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: todo}
+  A18: {status: done, evidence: ".github/ISSUE_TEMPLATE/academic_review.md"}
+  A19: {status: partial, note: "GitHub About/topics managed on remote"}
+  A20: {status: done, evidence: "ARCHITECTURE.md"}
+  A21: {status: todo}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done, note: "main branch; Alexander Stephen Donahue"}
+  A24: {status: done, note: "No secrets, build outputs, or files over 5 MB committed"}
+  A25: {status: todo, note: "CI runs on ubuntu-latest; tested locally on Windows"}
+  A26: {status: todo}
+  A27: {status: n/a, note: "Data catalogue with no hosted Pages site"}
+  A28: {status: n/a, note: "Not an installable software package"}
+  A29: {status: partial, evidence: "KANBAN.md"}
+  A30: {status: todo}
+  A31: {status: done, evidence: "justfile"}
+  A32: {status: done, evidence: "AGENTS.md"}
+  A33: {status: done, evidence: "docs/configuration.md"}
+  A34: {status: n/a, note: "Not a service"}
+  A35: {status: todo}
+  A36: {status: n/a, note: "Not deployed"}
+  A37: {status: n/a, note: "No performance claims"}
+  A38: {status: n/a, note: "No graphical UI"}
+  A39: {status: done, evidence: "NOTICE"}
+  A40: {status: n/a, note: "No runtime AI model calls; offline AI-assisted authoring disclosed in docs/AI_REVIEW.md"}
+  A41: {status: n/a, note: "Not a library/API package"}
+  A42: {status: partial, note: "Status described in README.md and AGENTS.md"}
+  A43: {status: n/a, note: "Not a library package"}
+  A44: {status: todo}
+  A45: {status: n/a, note: "Collects or processes no personal data"}
+  B01: {status: done, evidence: "justfile"}
+  B02: {status: n/a, note: "Stdlib-only Python scripts (optional jsonschema installed in CI)"}
+  B03: {status: done, evidence: ".github/workflows/ci.yml", note: "Deterministic rag/INDEX.jsonl drift gate"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/test_catalogue.py"}
+  B06: {status: done, evidence: "tests/test_catalogue.py"}
+  B07: {status: done, evidence: "tests/test_catalogue.py"}
+  B08: {status: done, evidence: "rag/INDEX.jsonl", note: "Byte-identical snapshot verified by build_rag.py + git diff"}
+  B09: {status: done, evidence: "schema/problem.schema.json", note: "JSON Schema Draft 2020-12 contract validated in CI"}
+  B10: {status: n/a, note: "Static data catalogue with deterministic validation scripts"}
+  B11: {status: n/a, note: "No secondary solver implementation"}
+  B12: {status: n/a, note: "No numeric oracle"}
+  B13: {status: todo}
+  B14: {status: n/a, note: "Not a simulation or ML pipeline"}
+  B15: {status: n/a, note: "No native/untrusted parser surface"}
+  B16: {status: n/a, note: "No native code"}
+  B17: {status: todo}
+  B18: {status: todo}
+  B19: {status: n/a, note: "No concurrent code"}
+  B20: {status: n/a, note: "No numerical computation"}
+  B21: {status: n/a, note: "Not a service"}
+  B22: {status: n/a, note: "Catalogue only; no formal proofs claimed"}
+  B23: {status: n/a, note: "No protocol model"}
+  B24: {status: n/a, note: "Catalogue only"}
+  B25: {status: n/a, note: "No native code"}
+  B26: {status: n/a, note: "No performance claims"}
+  B27: {status: n/a, note: "No performance claims"}
+  B28: {status: n/a, note: "No statistical experiments"}
+  B29: {status: n/a, note: "No statistical experiments"}
+  B30: {status: n/a, note: "No statistical experiments"}
+  B31: {status: n/a, note: "No statistical experiments"}
+  B32: {status: n/a, note: "No experimental pre-registration"}
+  B33: {status: n/a, note: "No ML training"}
+  B34: {status: n/a, note: "No runtime generative AI"}
+  B35: {status: todo}
+  B36: {status: partial, evidence: "SECURITY.md"}
+  B37: {status: done, evidence: ".github/workflows/ci.yml", note: "SHA256SUMS generated in CI for rag/INDEX.jsonl and schema"}
+  B38: {status: todo, note: "No tagged release yet"}
+  B39: {status: todo}
+  B40: {status: done, evidence: "docs/logs/PROJECT_LOG.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: partial, evidence: "REPLICATION.md", note: "CI and author workstation runs recorded; no third-party replication yet"}
+  B45: {status: done, evidence: "docs/audits/AUDIT-2026-06-14.md"}

@@ -9,14 +9,18 @@ message: >-
   and unproven conjectures and claims to solve none of them.
 type: dataset
 authors:
-  - given-names: Alexander
+  - given-names: Alexander Stephen
     family-names: Donahue
     alias: 0thernes
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
     email: 0_0@0thernes.art
     roles:
       - "Author"
       - "Director"
       - "Curator / Reviewer (Human-in-the-Loop)"
+version: "0.1.0"
+date-released: "2026-11-27"
 repository-code: "https://github.com/0thernes/unsolved-black-hole-problems"
 abstract: >-
   A ranked, research-grade catalogue of the major open problems about black

@@ -1,0 +1,25 @@
+# unsolved-black-hole-problems
+
+> Ranked, schema-validated research catalogue and RAG corpus of 16 open problems in black-hole physics (solves 0/16 problems; archived as 0TH-DISC-006). Follows Build Standard for LLMs v1.2.0.
+
+Start with `AGENTS.md` for canonical commands, hard rules, and epistemic constraints.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, commands, hard rules (R1–R8), finding classes, and known traps
+
+## Verification and integrity
+
+- [CLAIMS.md](CLAIMS.md): scoped claims, automated checks, and falsification conditions (explicitly 0/16 solved)
+- [LIMITATIONS.md](LIMITATIONS.md): scope, review status, citation-check limits, and literal-vs-metaphor table
+- [REPLICATION.md](REPLICATION.md): exact clean-clone validation, RAG rebuild, and unit test commands
+- [PHILOSOPHY.md](PHILOSOPHY.md): epistemic charter, truth tiers, and ranking criteria
+- [docs/AI_REVIEW.md](docs/AI_REVIEW.md): AI-assistance disclosure and reproducible multi-model review prompt
+
+## Project docs
+
+- [README.md](README.md): master ranked table of 16 open problems, quickstart, and repository layout
+- [ARCHITECTURE.md](ARCHITECTURE.md): data flow, schema, and RAG architecture
+- [schema/problem.schema.json](schema/problem.schema.json): JSON Schema (Draft 2020-12) for problem entries
+- [CHANGELOG.md](CHANGELOG.md): dated change history including 2026-11-26 statement audit corrections
+- [SECURITY.md](SECURITY.md): security policy and scope

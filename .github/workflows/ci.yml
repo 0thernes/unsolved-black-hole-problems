@@ -24,6 +24,9 @@ jobs:
       - name: Validate structure + every problem.json against the schema
         run: python scripts/validate.py
 
+      - name: Run automated catalogue unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
       - name: Rebuild the RAG index and confirm it is committed (no drift)
         run: |
           python scripts/build_rag.py
@@ -33,3 +36,8 @@ jobs:
             exit 1
           fi
           echo "RAG index is up to date."
+
+      - name: Record corpus checksums (SHA256SUMS)
+        run: |
+          sha256sum rag/INDEX.jsonl schema/problem.schema.json > SHA256SUMS
+          cat SHA256SUMS

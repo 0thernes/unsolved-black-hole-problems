@@ -44,7 +44,34 @@ Claude) verification framework — is stated honestly in
 License: **Proprietary — All Rights Reserved** (see [LICENSE](LICENSE)); public
 visibility is source-viewing, with scholarly citation and academic review
 expressly welcomed. Branch: `main`. CI: GitHub Actions (schema + structural
-validation).
+validation + unit tests). See [CLAIMS.md](CLAIMS.md),
+[LIMITATIONS.md](LIMITATIONS.md), [REPLICATION.md](REPLICATION.md),
+[SECURITY.md](SECURITY.md), and [AGENTS.md](AGENTS.md).
+
+## Quickstart
+
+```bash
+git clone https://github.com/0thernes/unsolved-black-hole-problems.git
+cd unsolved-black-hole-problems
+pip install jsonschema   # optional locally; enables full Draft 2020-12 schema check
+python scripts/validate.py
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+## Usage
+
+- Browse the 16 open problems in the table below or under `problems/<NN-slug>/`.
+- Query or embed the deterministic JSONL corpus in `rag/INDEX.jsonl` (584 records:
+  16 problems, 407 papers, 161 physicists).
+- After editing any `problems/<NN-slug>/problem.json`, rebuild the RAG index and
+  re-validate:
+
+```bash
+python scripts/build_rag.py
+python scripts/validate.py
+```
+
+Full verification steps and expected outputs: [REPLICATION.md](REPLICATION.md).
 
 ---
 

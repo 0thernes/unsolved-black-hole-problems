@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.0] - 2026-11-27 — Build Standard v1.2.0 hardening and automated tests
+
+Repository hygiene, Build Standard v1.2.0 alignment, and automated unit tests.
+No problem data or RAG records changed (0/16 open problems solved).
+
+- Added single version source `VERSION` (`0.1.0`, synchronized with
+  `CITATION.cff` and this changelog), `SECURITY.md`, `CLAIMS.md`,
+  `LIMITATIONS.md`, `REPLICATION.md`, `repo.yaml`, `justfile`, and canonical
+  agent entry points (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`,
+  `.cursor/rules/build-standard.mdc`, `llms.txt`).
+- Added `tests/test_catalogue.py` (`unittest`) verifying catalogue validation,
+  exact RAG record breakdown (`584` records = `16` problem + `407` paper +
+  `161` physicist), zero-solved invariant (`0/16`), deterministic RAG rebuild,
+  and negative schema/citation-integrity tests; wired into `.github/workflows/ci.yml`.
+- Added `Quickstart` and `Usage` sections to `README.md` and ORCID/version
+  metadata to `CITATION.cff`.
+
 ## 2026-11-26 — Claim wording corrected after the archive statement audit
 
 Part of the archive-wide statement audit
